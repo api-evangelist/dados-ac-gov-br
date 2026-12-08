@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Acre Open Data is a state government open-data portal for Brazil running CKAN. It exposes the CKAN catalog API over approximately 20 datasets.
+O Dados AC é uma iniciativa do Governo do Estado do Acre que busca promover a transparência, disponibilizando os dados no âmbito do Estado visando disseminar toda e qualquer informação de interesse público, de forma a facilitar a localização e reutilização desses dados e informações. O objetivo é fomentar o desenvolvimento colaborativo de soluções inovadoras junto aos cidadãos, setor privado, universidades e organizações não governamentais, podendo impactar positivamente a sociedade acreana.
 
 **Areas:** Open Data · CKAN · Data Catalog · DCAT · Government Data · Open Data Portal · State Government · Brazil
 
@@ -72,37 +72,59 @@ Acre Open Data is a state government open-data portal for Brazil running CKAN. I
 
 Everything profiled for Acre Open Data is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dados-ac-gov-br/](https://apis.io/providers/dados-ac-gov-br/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Acre Open Data CKAN Action API](https://apis.io/apis/dados-ac-gov-br/catalog/) — CKAN Action API for Acre Open Data, ~20 datasets. Base URL https://dados.ac.gov.br/api/3/action/.
+- [Acre Open Data API](https://apis.io/apis/dados-ac-gov-br/dados-ac-gov-br-api/) — Acre Open Data API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiActionResourceUpdateResponse](https://apis.io/schemas/dados-ac-gov-br/dados-ac-gov-br-get-api-action-resource-update-response/)
+- [GetApiSearchDatasetResponse](https://apis.io/schemas/dados-ac-gov-br/dados-ac-gov-br-get-api-search-dataset-response/)
+- [GetApi3ActionGroupListResponse](https://apis.io/schemas/dados-ac-gov-br/dados-ac-gov-br-get-api3-action-group-list-response/)
+- [GetResponse](https://apis.io/schemas/dados-ac-gov-br/dados-ac-gov-br-get-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dados Ac Gov Br Context](https://apis.io/jsonld/dados-ac-gov-br/dados-ac-gov-br-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Acre Open Data API Rules](https://apis.io/rules/dados-ac-gov-br/dados-ac-gov-br-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dados Ac Gov Br Domain Security](https://apis.io/security/dados-ac-gov-br/dados-ac-gov-br-domain-security/)
+- [Acre Open Data Domain Security](https://apis.io/security/dados-ac-gov-br/dados-ac-gov-br-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dados Ac Gov Br Plans Pricing](https://apis.io/plans/dados-ac-gov-br/dados-ac-gov-br-plans-pricing/)
+- [Acre Open Data Plans Pricing](https://apis.io/plans/dados-ac-gov-br/dados-ac-gov-br-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dados Ac Gov Br Rate Limits](https://apis.io/rate-limits/dados-ac-gov-br/dados-ac-gov-br-rate-limits/)
+- [Acre Open Data Rate Limits](https://apis.io/rate-limits/dados-ac-gov-br/dados-ac-gov-br-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dados Ac Gov Br Finops](https://apis.io/finops/dados-ac-gov-br/dados-ac-gov-br-finops/)
+- [Acre Open Data Finops](https://apis.io/finops/dados-ac-gov-br/dados-ac-gov-br-finops/)
 
 ## Where to find this API
 
@@ -110,10 +132,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://dados.ac.gov.br)
 - [Documentation](https://docs.ckan.org/en/latest/api/)
+- [Getting started](https://docs.ckan.org/en/latest/maintaining/getting-started.html)
 
 ## API Evangelist rating
 
-**Kin Score 7.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.5** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -122,9 +145,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 1.3** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,8 +170,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Government & Public Sector
+**Regulatory alignment 0.0** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dados-ac-gov-br/](https://apis.io/providers/dados-ac-gov-br/).
 
